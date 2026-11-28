@@ -1,6 +1,6 @@
 <!--
 **************************************************************************
-Nom         : babylon-berlin.html
+Nom         : babylon-berlin-style.html
 Auteur      : Valentin Dalix
 Date        : 28/11/2026
 Version     : 1.0
@@ -19,30 +19,21 @@ Description : Page de l'exercice 2.1 dupliquée pour l'exercice 3.1 (ajout du CS
 
 <head>
 
-    <!-- Balises essentielles au format HTML -->
 
-    <!-- Indique l'encodage utilisé, à placer en premier par convention. -->
     <meta charset="UTF-8">
 
-    <!-- Rend le site "responsive", c'est-à-dire adapté aux mobiles et tablettes. À placer en deuxième par convention.-->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Titre de la page, pour le référencement notamment. -->
     <title>Babylon Berlin - Historiquement exact ?</title>
 
-    <!-- Description utilisée pour le référencement sur les moteurs de recherche. -->
     <meta name="description" content="La fin de la saison 5 de Babylon Berlin est-elle historiquement exacte? Quelles sont les thèses soutenues par les historiens aujourd'hui?">
 
-    <!-- Identification de l'auteur. -->
     <meta name="author" content="Valentin Dalix">
 
-    <!-- Utile uniquement si les arguments sont différents, par exemple pour demander que la page ne soit PAS référencée. -->
     <meta name="robots" content="index, follow">
 
-    <!-- Identifie quelle est l'adresse "officielle" de la page -->
     <link rel="canonical" href="http://ied.visiteylix.com/babylon-berlin.html">
 
-    <!-- Balises essentielles au format LD-JSON -->
     <script type="application/ld+json">
         {
             "@context": "https://schema.org",
@@ -64,49 +55,19 @@ Description : Page de l'exercice 2.1 dupliquée pour l'exercice 3.1 (ajout du CS
         }
     </script>
 
-    <!-- Les trois sets suivants sont commentés, ils sont présents uniquement par principe, pour montrer que j'ai bien fait mes recherches... -->
-
-    <!-- Balises optionnelles dites OpenGraph (d'où le "og"), pour le partage sur les réseaux sociaux...
-    <meta property="og:type" content="article">
-    <meta property="og:url" content="http://ied.visiteylix.com/babylon-berlin.html">
-    <meta property="og:title" content="Babylon Berlin - Historiquement exact ?">
-    <meta property="og:description" content="La fin de la saison 5 de Babylon Berlin est-elle historiquement exacte? Quelles sont les thèses soutenues par les historiens aujourd'hui?">
-    <meta property="og:image" content="http://ied.visiteylix.com/images/babylon-berlin_logo.png">
-    <meta property="og:locale" content="fr_FR">
-    -->
-
-    <!-- Balises optionnelles pour X (Twitter), apparemment inutiles car en leur absence ce sont les balises OG qui sont utilisées...
-    <meta name="twitter:card" content="card">
-    <meta name="twitter:site" content="@jaipastwitterheureusement">
-    <meta name="twitter:title" content="Babylon Berlin - Historiquement exact ?">
-    <meta name="twitter:description" content="La fin de la saison 5 de Babylon Berlin est-elle historiquement exacte? Quelles sont les thèses soutenues par les historiens aujourd'hui?">
-    <meta name="twitter:image" content="http://ied.visiteylix.com/images/babylon-berlin_logo.png">
-    -->
-
-    <!-- Balises optionnelles pour les applications mobiles / web apps (couleur de la barre de navigation sur navigateur mobile / exécution en plein écran sur iOS / couleur de la barre de statut supérieure sur iPhone)...
-    <meta name="theme-color" content="#336699">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="default">
-    -->
-
-    <!-- Balises inutiles ou obsolètes (la première est inutile car c'est le comportement par défaut de Google, la deuxième est obsolète parce que Google l'ignore.)
-    <meta name="googlebot" content="index, follow">
-    <meta name="keywords" content="word1, word2, word3">
-    -->
-    
 </head>
 
 <body>
     
     <h1><cite>Babylon Berlin</cite> : Historiquement exact ?</h1>
-    <img src="images/babylon-berlin_logo.png" height="200" alt="Le logo de la série télévisée Babylon Berlin"> <!-- À priori je devrais gérer la taille avec CSS, mais pour l'instant je garde ça par soucis de lisibilité... -->
+    <img src="images/babylon-berlin_logo.png" height="200" alt="Le logo de la série télévisée Babylon Berlin">
     
     <div>
 
         <h2>Présentation de la série.</h2>
         <p><cite>Babylon Berlin</cite> est une série télévisée allemande en cinq saisons, diffusée pour la première fois en 2017 sur la chaîne Sky Deutschland, et qui a connu son épilogue le 10 septembre 2026. La série suit les aventures de Gereon Rath et Charlotte Ritter, respectivement jeunes inspecteur et sténographe au sein de la police berlinoise, dans les dernières années de la république de Weimar.</p>
         <figure>
-            <video controls height="200"> <!-- À priori je devrais gérer la taille avec CSS, mais pour l'instant je garde ça par soucis de lisibilité... -->
+            <video controls height="200">
                 <source src="videos/babylon-berlin_trailer.mp4" type="video/mp4">
                 Trailer de la saison 5 de <cite>Babylon Berlin</cite>.
             </video>
@@ -129,7 +90,7 @@ Description : Page de l'exercice 2.1 dupliquée pour l'exercice 3.1 (ajout du CS
         <p>Cet épilogue, je l'ai découvert il y a quelques jours, et il m'a posé question.</p>
         <p>Dans la série, un personnage appelé Marinus van der Lubbe, syndicaliste néerlandais, proche du parti communiste mais dont il réprouve le manque d'actions fermes et violentes, est filmé tentant de mettre le feu à plusieurs bâtiments publics les jours précédant l'incendie du Parlement allemand. Il est aussi filmé en train d'être approché par des hommes identifiés comme appartenant au parti nazi et qui semblent réussir à profiter de ses capacités intellectuelles visiblement limitées afin de le manipuler et de le convaincre de mettre le feu au Reichstag. On le voit entrer par effraction dans le bâtiment et tenter d'y mettre maladroitement le feu, mais c'est au final une unité S.A. (la milice paramilitaire nazie) qui vient déclencher l'incendie. Marinus van der Lubbe sera arrêté, utilisé comme bouc émissaire, puis condamné par une loi rétroactive à la guillotine et exécuté en 1934.</p>
         <figure>
-            <img src="images/incendie-reichstag.jpeg" height="200" alt="Photographie du Reichstag en feu en février 1933."> <!-- À priori je devrais gérer la taille avec CSS, mais pour l'instant je garde ça par soucis de lisibilité... -->
+            <img src="images/incendie-reichstag.jpeg" height="200" alt="Photographie du Reichstag en feu en février 1933.">
             <figcaption>Photographie du Reichstag en feu en février 1933.</figcaption>
         </figure>
         <p>Devant ces scènes, d'anciens souvenirs de cours me remontent : s'il est factuellement correct d'affirmer que les nazis et le pouvoir en place ont utilisé cet incendie comme prétexte pour lancer une vague de répression sans précédent dans le pays (contre la presse, les opposants politiques, les Juifs...), est-il historiquement correct que cet incendie a bien été déclenché par la milice nazie d'Hitler, ou est-ce un choix délibéré des auteurs que de prendre position?</p>

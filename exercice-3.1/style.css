@@ -9,3 +9,81 @@ Description : Feuille de style ajoutée dans l'exercice 3.1 pour changer
 l'apparence de la page créée dans l'exercice 2.1
 **************************************************************************/
 
+/*
+Noir jauni: #080807
+Jaune or: #C0A43F
+Jaune or assombri: #57451F
+Brun charbon: #191710
+Beige discret: #B6AA8E
+Blanc ivoire: #F1EAD8 */
+
+
+:root {
+    --color-background: #080807;
+    --color-text: #F1EAD8;
+    --color-h1: #C0A43F;
+    --color-h2: #C0A43FCC;
+    --color-h3: #B6AAB6;
+    --color-a: #C09A3F;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: Helvetica, sans-serif;
+}
+
+h1 {
+    color: var(--color-h1);
+    text-align: center;
+}
+
+h2{
+    color: var(--color-h2);
+}
+
+h3{
+    color: var(--color-h3);
+}
+
+p{
+    color: var(--color-text);
+    text-align: justify;
+}
+
+a{
+    color: var(--color-a);
+}
+
+.logo{
+    display: block;
+    width:20%;
+    height:auto;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.trailer{
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.trailer video {
+    width: 100%;
+    height: auto;
+}
+
+.image {
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.image img {
+    width: 100%;
+    height: auto;
+}

@@ -12,13 +12,10 @@ Description : Page de l'exercice 2.1 dupliquée pour l'exercice 3.1 (ajout du CS
 
 <!DOCTYPE html>
 
-<!-- Pas du HTML, mais utile pour identifier le langage utilisé. -->
 <!DOCTYPE html>
-<!-- Indique la langue. -->
 <html lang="fr">
 
 <head>
-
 
     <meta charset="UTF-8">
 
@@ -33,6 +30,9 @@ Description : Page de l'exercice 2.1 dupliquée pour l'exercice 3.1 (ajout du CS
     <meta name="robots" content="index, follow">
 
     <link rel="canonical" href="http://ied.visiteylix.com/babylon-berlin.html">
+
+    <!-- Indique au fichier la fonction (type) et l'emplacement (href) du fichier CSS qu'il doit utiliser. -->
+    <link rel="stylesheet" type="text/css" href="style.css">
 
     <script type="application/ld+json">
         {
@@ -58,16 +58,17 @@ Description : Page de l'exercice 2.1 dupliquée pour l'exercice 3.1 (ajout du CS
 </head>
 
 <body>
-    
+
+    <!-- J'ai ajouté <class="logo"> afin de gérer la position de l'image dans mon fichier style.css, et j'ai aussi inversé l'ordre de <h1> et <img> -->
+    <img class="logo" src="images/babylon-berlin_logo.png" alt="Le logo de la série télévisée Babylon Berlin">
     <h1><cite>Babylon Berlin</cite> : Historiquement exact ?</h1>
-    <img src="images/babylon-berlin_logo.png" height="200" alt="Le logo de la série télévisée Babylon Berlin">
     
     <div>
 
         <h2>Présentation de la série.</h2>
         <p><cite>Babylon Berlin</cite> est une série télévisée allemande en cinq saisons, diffusée pour la première fois en 2017 sur la chaîne Sky Deutschland, et qui a connu son épilogue le 10 septembre 2026. La série suit les aventures de Gereon Rath et Charlotte Ritter, respectivement jeunes inspecteur et sténographe au sein de la police berlinoise, dans les dernières années de la république de Weimar.</p>
-        <figure>
-            <video controls height="200">
+        <figure class="trailer">
+            <video controls>
                 <source src="videos/babylon-berlin_trailer.mp4" type="video/mp4">
                 Trailer de la saison 5 de <cite>Babylon Berlin</cite>.
             </video>
@@ -89,8 +90,8 @@ Description : Page de l'exercice 2.1 dupliquée pour l'exercice 3.1 (ajout du CS
         <h3>L'incendiaire du Reichstag, d'après la série... et un questionnement qui apparaît.</h3>
         <p>Cet épilogue, je l'ai découvert il y a quelques jours, et il m'a posé question.</p>
         <p>Dans la série, un personnage appelé Marinus van der Lubbe, syndicaliste néerlandais, proche du parti communiste mais dont il réprouve le manque d'actions fermes et violentes, est filmé tentant de mettre le feu à plusieurs bâtiments publics les jours précédant l'incendie du Parlement allemand. Il est aussi filmé en train d'être approché par des hommes identifiés comme appartenant au parti nazi et qui semblent réussir à profiter de ses capacités intellectuelles visiblement limitées afin de le manipuler et de le convaincre de mettre le feu au Reichstag. On le voit entrer par effraction dans le bâtiment et tenter d'y mettre maladroitement le feu, mais c'est au final une unité S.A. (la milice paramilitaire nazie) qui vient déclencher l'incendie. Marinus van der Lubbe sera arrêté, utilisé comme bouc émissaire, puis condamné par une loi rétroactive à la guillotine et exécuté en 1934.</p>
-        <figure>
-            <img src="images/incendie-reichstag.jpeg" height="200" alt="Photographie du Reichstag en feu en février 1933.">
+        <figure class="image">
+            <img src="images/incendie-reichstag.jpeg" alt="Photographie du Reichstag en feu en février 1933.">
             <figcaption>Photographie du Reichstag en feu en février 1933.</figcaption>
         </figure>
         <p>Devant ces scènes, d'anciens souvenirs de cours me remontent : s'il est factuellement correct d'affirmer que les nazis et le pouvoir en place ont utilisé cet incendie comme prétexte pour lancer une vague de répression sans précédent dans le pays (contre la presse, les opposants politiques, les Juifs...), est-il historiquement correct que cet incendie a bien été déclenché par la milice nazie d'Hitler, ou est-ce un choix délibéré des auteurs que de prendre position?</p>

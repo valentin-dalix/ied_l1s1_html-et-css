@@ -17,22 +17,27 @@ Brun charbon: #191710
 Beige discret: #B6AA8E
 Blanc ivoire: #F1EAD8 */
 
-
+/*  */
 :root {
     --color-background: #080807;
     --color-text: #F1EAD8;
     --color-h1: #C0A43F;
     --color-h2: #C0A43FCC;
     --color-h3: #B6AAB6;
-    --color-a: #C09A3F;
+    --color-a: #C0A43FCC;
 }
 
+/* Les éléments suivants d'appliquent à tout le document, sauf indication contraire dans les sections suivantes */
 body {
     background-color: var(--color-background);
     color: var(--color-text);
     font-family: Helvetica, sans-serif;
+    margin-left: auto;
+    margin-right: auto;
+    width: 90%;
 }
 
+/* Hiérarchie */
 h1 {
     color: var(--color-h1);
     text-align: center;
@@ -40,10 +45,14 @@ h1 {
 
 h2{
     color: var(--color-h2);
+    border-bottom: 1px solid var(--color-h2);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
 }
 
 h3{
     color: var(--color-h3);
+    font-style: italic
 }
 
 p{
@@ -55,9 +64,23 @@ a{
     color: var(--color-a);
 }
 
+ul {
+    text-align: justify;
+}
+
+ul li::marker {
+    content: "\2022  ";
+}
+
+.ul-perso li::marker {
+    content: "\25B8  ";
+}
+
+
+/* Media */
 .logo{
     display: block;
-    width:20%;
+    width:30%;
     height:auto;
     margin-left: auto;
     margin-right: auto;
@@ -65,9 +88,12 @@ a{
 }
 
 .trailer{
+    float: left;
     width: 50%;
-    margin-left: auto;
-    margin-right: auto;
+    margin-top: 1rem;
+    margin-left: 0rem;
+    margin-right: 1rem;
+    margin-bottom: 0.5rem;
     text-align: center;
 }
 
@@ -77,9 +103,12 @@ a{
 }
 
 .image {
+    float: right;
     width: 50%;
-    margin-left: auto;
-    margin-right: auto;
+    margin-top: 1rem;
+    margin-left: 1rem;
+    margin-right: 0rem;
+    margin-bottom: 0.5rem;
     text-align: center;
 }
 

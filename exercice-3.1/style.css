@@ -9,15 +9,14 @@ Description : Feuille de style ajoutée dans l'exercice 3.1 pour changer
 l'apparence de la page créée dans l'exercice 2.1
 **************************************************************************/
 
-/*
-Noir jauni: #080807
+/* Noir jauni: #080807
 Jaune or: #C0A43F
 Jaune or assombri: #57451F
 Brun charbon: #191710
 Beige discret: #B6AA8E
 Blanc ivoire: #F1EAD8 */
 
-/*  */
+/* Permet de déclarer des variables réutilisables dans le reste de la feuille de style */
 :root {
     --color-background: #080807;
     --color-text: #F1EAD8;
@@ -31,16 +30,17 @@ Blanc ivoire: #F1EAD8 */
 body {
     background-color: var(--color-background);
     color: var(--color-text);
-    font-family: Helvetica, sans-serif;
+    font-family: Verdana, sans-serif;
     margin-left: auto;
     margin-right: auto;
     width: 90%;
 }
 
-/* Hiérarchie */
+/* Style par défaut des balises basiques */
 h1 {
     color: var(--color-h1);
     text-align: center;
+    border: 0.1rem solid;
 }
 
 h2{
@@ -52,7 +52,6 @@ h2{
 
 h3{
     color: var(--color-h3);
-    font-style: italic
 }
 
 p{
@@ -60,8 +59,25 @@ p{
     text-align: justify;
 }
 
-a{
+
+/* Pour les trois parties du document, si besoin */
+.partie1 {
+}
+
+.partie2 {
+}
+
+.sources {
+}
+
+
+/* Pour des particularités locales */
+a {
     color: var(--color-a);
+}
+
+a:hover{
+    color: var(--color-h3);
 }
 
 ul {
@@ -77,7 +93,8 @@ ul li::marker {
 }
 
 
-/* Media */
+
+/* Pour les images et vidéos */
 .logo{
     display: block;
     width:30%;
@@ -95,6 +112,10 @@ ul li::marker {
     margin-right: 1rem;
     margin-bottom: 0.5rem;
     text-align: center;
+    background-color: #57451F;
+    border: 1px solid #C0A43F;
+    border-radius: 1rem;
+    padding: 0.5rem;
 }
 
 .trailer video {
@@ -110,9 +131,17 @@ ul li::marker {
     margin-right: 0rem;
     margin-bottom: 0.5rem;
     text-align: center;
+    background-color: #57451F;
+    border: 1px solid #C0A43F;
+    border-radius: 1rem;
+    padding: 0.5rem;
 }
 
 .image img {
     width: 100%;
     height: auto;
+}
+
+figcaption {
+    font-size: small;
 }

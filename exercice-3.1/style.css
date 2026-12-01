@@ -9,20 +9,16 @@ Description : Feuille de style ajoutée dans l'exercice 3.1 pour changer
 l'apparence de la page créée dans l'exercice 2.1
 **************************************************************************/
 
-/* Noir jauni: #080807
-Jaune or: #C0A43F
-Jaune or assombri: #57451F
-Brun charbon: #191710
-Beige discret: #B6AA8E
-Blanc ivoire: #F1EAD8 */
 
 /* Permet de déclarer des variables réutilisables dans le reste de la feuille de style */
 :root {
     --color-background: #080807;
+    --color-box-background:#57451F;
+    --color-box-border:#C0A43F;
+    --color-h1: #E0C25A;
+    --color-h2: #C0A43F;
+    --color-h3: #B6AA8E;
     --color-text: #F1EAD8;
-    --color-h1: #C0A43F;
-    --color-h2: #C0A43FCC;
-    --color-h3: #B6AAB6;
     --color-a: #C0A43FCC;
 }
 
@@ -52,6 +48,8 @@ h2{
 
 h3{
     color: var(--color-h3);
+    text-decoration: underline;
+    text-underline-offset: 0.5rem;
 }
 
 p{
@@ -62,12 +60,15 @@ p{
 
 /* Pour les trois parties du document, si besoin */
 .partie1 {
+    clear: both;
 }
 
 .partie2 {
+    clear: both;
 }
 
 .sources {
+    clear: both;
 }
 
 
@@ -92,6 +93,9 @@ ul li::marker {
     content: "\25B8  ";
 }
 
+.intro-list {
+    font-weight: bold;
+}
 
 
 /* Pour les images et vidéos */
@@ -112,8 +116,8 @@ ul li::marker {
     margin-right: 1rem;
     margin-bottom: 0.5rem;
     text-align: center;
-    background-color: #57451F;
-    border: 1px solid #C0A43F;
+    background-color: var(--color-box-background);
+    border: 1px solid var(--color-box-border);
     border-radius: 1rem;
     padding: 0.5rem;
 }
@@ -131,8 +135,8 @@ ul li::marker {
     margin-right: 0rem;
     margin-bottom: 0.5rem;
     text-align: center;
-    background-color: #57451F;
-    border: 1px solid #C0A43F;
+    background-color: var(--color-box-background);
+    border: 1px solid var(--color-box-border);
     border-radius: 1rem;
     padding: 0.5rem;
 }

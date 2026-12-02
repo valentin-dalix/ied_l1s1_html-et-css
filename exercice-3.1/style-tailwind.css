@@ -1,0 +1,172 @@
+/**************************************************************************
+Nom         : style.css
+Auteur      : Valentin Dalix
+Date        : 28/11/2026
+Version     : 1.0
+Cours       : HTML & CSS
+Chapitre    : Les Feuilles de Style en Cascade
+Description : Feuille de style ajoutée dans l'exercice 3.1 pour changer
+l'apparence de la page créée dans l'exercice 2.1
+**************************************************************************/
+
+
+/* Permet de déclarer des variables réutilisables dans le reste de la feuille de style, grâce au selecteur "root". "--" permet de déclarer une variable dont je peux choisir le nom moi-même. Je l'utilise ensuite dans les autres sections avec "var(--nom)". */
+:root {
+    /* */
+    --color-background: #080807; 
+    --color-box-background:#57451F;
+    --color-box-border:#C0A43F;
+    --color-h1: #E0C25A;
+    --color-h2: #C0A43F;
+    --color-h3: #B6AA8E;
+    --color-text: #F1EAD8;
+    --color-a: #C0A43FCC;
+}
+
+/* Les éléments suivants d'appliquent à tout le document, sauf indication contraire dans les sections suivantes, grâce au selecteur "body". */
+body {
+    /* "background-color" pour la couleur de fond */
+    background-color: var(--color-background);
+    /* "color" pour la couleur du texte. */
+    color: var(--color-text);
+    /* "font-family" pour la famille de police (serif, sans-serif, monospace ou cursive) ainsi que des polices utilisables (dans l'ordre de préférence). */
+    font-family: Verdana, sans-serif;
+    /* "margin-xxxx" determine la taille des marges. Ici, j'ai choisi "auto" à gauche et à droit pour que mon "body" soit centré. */
+    margin-left: auto;
+    margin-right: auto;
+    /* "width" détermine la largeur totale que prend "body" sur l'écran qui affiche la page. */
+    width: 90%;
+}
+
+/* Style par défaut des balises basiques */
+h1 {
+    color: var(--color-h1);
+    /* "text-align" détermine si le texte est centré, fer à gauche, fer à droite ou justifié. */
+    text-align: center;
+    /* "border" (et "border-xxxx") permet l'ajout de bordures, pour faire un cadre ou souligner, par exemple. Ici, cela trace un cadre autour du titre, dont chacun des traits fait 0.1rem de largeur. Les traits sont continus grâce à "solid" et prennent toute la largeur de ma page car "h1" fait partie de "body" dans ma page HTML. */
+    border: 0.1rem solid;
+}
+
+h2{
+    color: var(--color-h2);
+    /* Un autre exemple ici : border-bottom me permet de souligner (visuellement) le texte de "h2" en traçant un trait solide de 0.1rem de largeur de la couleur de la variable "--color-h2".*/
+    border-bottom: 0.1rem solid var(--color-h2);
+    margin-bottom: 1rem;
+}
+
+h3{
+    color: var(--color-h3);
+    /* "text-decoration" permet de souligner uniquement le texte et pas l'objet entier, à la différence de "border-bottom". */
+    text-decoration: underline;
+    /* "text-underline-offset" permet de gérer la distance entre le trait qui souligne le texte et ce dernier. Avec cette distance choisie, le trait ne coupe pas les jambes des lettres comme g, p, q... ce qui est (je trouve) plus joli. */
+    text-underline-offset: 0.4rem;
+}
+
+p{
+    color: var(--color-text);
+    text-align: justify;
+}
+
+
+/* Pour les trois parties du document, si besoin */
+.partie1 {
+    /* "clear:both" (peut être none, right ou left) indique indique qu'aucun élément flottant EXTÉRIEUR à ce bloc ne doit apparaître sur les côtés gauche et droit de cet élément. Cela permet d'exclure les éléments flottants qui ne font pas partie de ce bloc. Inutile dans mon cas, mais j'ai utilisé ces trois lignes pour experimenter alors je les laisse.*/
+    clear: both;
+}
+
+.partie2 {
+    clear: both;
+}
+
+.sources {
+    clear: both;
+}
+
+
+/* Pour des particularités locales */
+a {
+    color: var(--color-a);
+}
+
+/* Le selecteur "a:hover" indique que je souhaite que cela s'applique aux liens ("a") quand on passe la souris dessus ("hover", de l'anglais "planer, survoler"... comme le Hoverbaord dans Back To The Future, entre autres :)) */
+a:hover{
+    color: var(--color-h3);
+}
+
+ul {
+    text-align: justify;
+}
+
+/* Le selecteur "ul li::marker" indique que je souhaite que cela s'applique aux puces ("marker") des éléments de liste ("li") des listes non triées ("unordered lists", "ul"). Le double deux-points "::" permet de cibler un sous-élément précis de "li" et pas la totalité de "li".*/
+ul li::marker {
+    /* "content" permet d'indiquer le contenu souhaité. En l'occurence, je veux un cercle plein : c'est un caractère de la norme Unicode, U+2022. C'est une "séquence d'échappement héxadécimale". C'est déjà le contenu par défaut d'une liste pucée, MAIS l'indiquer comme ça me permet de gérer l'espacement entre la puce et le texte de manière uniforme sur toute la page, même si les puces ne sont pas les mêmes (voir bas de la page, avec les différentes puces MAIS le même espacement, représentés ici par deux espaces après la puce... il y a probablement mieux comme solution.).*/
+    content: "\2022  ";
+}
+
+.ul-perso li::marker {
+    content: "\25B8  ";
+}
+
+.intro-list {
+    /* "font-weight" gère la "graisse" du texte (de 0 à 900). J'ai découvert en experimentant avec plusieurs polices que toutes ne sont pas compatibles et n'ont que certains niveaux de graisse disponibles. */
+    font-weight: bold;
+}
+
+
+/* Pour les images et vidéos */
+.logo{
+    /* "display-block" considère mon logo comme un bloc complet, ce qui me permet de le centrer, autrement (si j'ai bien compris) l'image prendrait les caractéristiques de son block parent ("body" ici). */
+    display: block;
+    width:30%;
+    /* "height" gère la hauteur. J'ai choisi "auto" façon à ce que ma vidéo et mes images gardent leur ratio d'origine en fonction de leur largeur. */
+    height:auto;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.trailer{
+    /* "float" transforme le bloc en élément flottant, le texte à proximité s'enroulera donc autour et c'est le navigateur qui décidera comment afficher tout ça. "left" le place à gauche.*/
+    float: left;
+    width: 50%;
+    margin-top: 1rem;
+    margin-left: 0rem;
+    margin-right: 1rem;
+    margin-bottom: 0.5rem;
+    text-align: center;
+    background-color: var(--color-box-background);
+    border: 1px solid var(--color-box-border);
+    /* "border-radius" permet de rajouter un angle aux coins de la bordure que je viens de créer. */
+    border-radius: 1rem;
+    /* "padding" contrôle la quantité de "bourrage", l'espace entre l'objet dans les bordures et la bordure. Comme l'objet à l'intérieur a une taille prédéfinie, rajouter du padding augmnente la taille globale de mon élément. */
+    padding: 0.5rem;
+}
+
+.trailer video {
+    width: 100%;
+    height: auto;
+}
+
+.image {
+    float: right;
+    width: 50%;
+    margin-top: 1rem;
+    margin-left: 1rem;
+    margin-right: 0rem;
+    margin-bottom: 0.5rem;
+    text-align: center;
+    background-color: var(--color-box-background);
+    border: 1px solid var(--color-box-border);
+    border-radius: 1rem;
+    padding: 0.5rem;
+}
+
+.image img {
+    width: 100%;
+    height: auto;
+}
+
+figcaption {
+    /* "font-size" permet de gérer la taille de la police. J'en ai mis une plus petite pour les légendes de l'image et de la vidéo. */
+    font-size: small;
+}

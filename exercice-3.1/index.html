@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentin Dalix | Projets Web</title>
+    <style>
+        :root {
+            --background: #0b1628;
+            --surface: #142844;
+            --accent: #b08d57;
+            --text: #edf2f8;
+            --muted: #a9b8ca;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            padding: 2rem 8%;
+            border-bottom: 1px solid #294363;
+        }
+
+        header p {
+            color: var(--accent);
+            font-size: 0.85rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            max-width: 1000px;
+            width: 100%;
+            margin: auto;
+            padding: 4rem 2rem;
+        }
+
+        h1 {
+            font-family: Georgia, serif;
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            font-weight: normal;
+            margin-bottom: 1rem;
+        }
+
+        .intro {
+            color: var(--muted);
+            font-size: 1.1rem;
+            line-height: 1.7;
+            max-width: 600px;
+            margin-bottom: 3rem;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .project {
+            background: var(--surface);
+            border: 1px solid #294363;
+            border-radius: 12px;
+            padding: 2rem;
+            text-decoration: none;
+            color: var(--text);
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .project:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+        }
+
+        .project span {
+            color: var(--accent);
+            font-size: 0.8rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        .project h2 {
+            font-family: Georgia, serif;
+            font-size: 1.6rem;
+            font-weight: normal;
+            margin: 1rem 0;
+        }
+
+        .project p {
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        .arrow {
+            display: block;
+            margin-top: 2rem;
+            color: var(--accent);
+            font-size: 1.2rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            color: var(--muted);
+            font-size: 0.85rem;
+            border-top: 1px solid #294363;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <p>Portfolio académique · Licence Informatique</p>
+    </header>
+
+    <main>
+        <h1>Bienvenue.</h1>
+
+        <p class="intro">
+            Retrouvez ici mes projets réalisés dans le cadre de ma formation en informatique, ainsi que mes explorations du développement web.
+        </p>
+
+        <section class="projects">
+
+            <a class="project" href="babylon-berlin.html">
+                <span>HTML & CSS - Exercice 2.1</span>
+                <h2>Structure HTML simple</h2>
+                <p>
+                    Création d'une page web basique sur la série <i>Babylon Berlin</i> et réflexion sur sa précision historique.
+                </p>
+                <span class="arrow">Voir la page →</span>
+            </a>
+
+            <a class="project" href="babylon-berlin-style.html">
+                <span>HTML & CSS - Exercice 3.1.1</span>
+                <h2>Feuille de style basique</h2>
+                <p>
+                    Création de la feuille de style CSS associée à l'exercice 2.1 pour façonner son expérience visuelle.
+                </p>
+                <span class="arrow">Voir la page →</span>
+            </a>
+
+            <a class="project" href="babylon-berlin-style-tailwind.html">
+                <span>HTML & CSS - Exercice 3.1.2</span>
+                <h2>Feuille de style avec Tailwind</h2>
+                <p>
+                    Création de la feuille de style CSS associée à l'exercice 2.1 en utilisant le framework CSS <i>Tailwind</i>.
+                </p>
+                <span class="arrow">Voir la page →</span>
+            </a>
+
+
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 Valentin Dalix · Licence Informatique
+    </footer>
+
+</body>
+</html>

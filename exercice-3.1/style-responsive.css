@@ -1,0 +1,85 @@
+/**************************************************************************
+Nom         : style-responsive.css
+Auteur      : Valentin Dalix
+Date        : 03/12/2026
+Version     : 1.0
+Cours       : HTML & CSS
+Chapitre    : Les Feuilles de Style en Cascade
+Description : Feuille de style ajoutée dans l'exercice 3.1 pour changer
+l'apparence de la page créée dans l'exercice 2.1 (avec Tailwind)
+**************************************************************************/
+
+:root {
+    /* */
+    --color-background: #080807; 
+    --color-box-background:#57451F;
+    --color-box-border:#C0A43F;
+    --color-h1: #E0C25A;
+    --color-h2: #C0A43F;
+    --color-h3: #B6AA8E;
+    --color-text: #F1EAD8;
+    --color-a: #C0A43FCC;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: Verdana, sans-serif;
+    margin-left: auto;
+    margin-right: auto;
+    width: 90%;
+}
+
+h1 {
+    color: var(--color-h1);
+    text-align: center;
+    border: 0.1rem solid;
+}
+
+h2{
+    color: var(--color-h2);
+    border-bottom: 0.1rem solid var(--color-h2);
+    margin-bottom: 1rem;
+}
+
+h3{
+    color: var(--color-h3);
+    text-decoration: underline;
+    text-underline-offset: 0.4rem;
+}
+
+.partie1 {
+    clear: both;
+}
+
+.partie2 {
+    clear: both;
+}
+
+.sources {
+    clear: both;
+}
+
+a {
+    color: var(--color-a);
+}
+
+a:hover{
+    color: var(--color-h3);
+}
+
+ul li::marker {
+    content: "\2022  ";
+}
+
+.ul-perso li::marker {
+    content: "\25B8  ";
+}
+
+.intro-list {
+    font-weight: bold;
+}
+
+figcaption {
+    font-size: small;
+}
